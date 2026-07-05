@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">bashment</string>
+    <string name="happy_birthday_ngala">Happy Birthday Ngala!</string>
+    <string name="from_zuri">from Zuri</string>
+    <string name="birthday_image">birthday image</string>
 </resources>
